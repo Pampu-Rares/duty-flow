@@ -1,5 +1,5 @@
-import { TEMPORARY_FAMILY } from "@/temporaryDatabase/family";
-import { TEMPORARY_USERS } from "@/temporaryDatabase/users";
+import { TEMPORARY_FAMILY } from "../temporaryDatabase/family";
+import { TEMPORARY_USERS } from "../temporaryDatabase/users";
 import { createContext, ReactNode, useContext, useState } from "react";
 
 type User = {
